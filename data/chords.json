@@ -1,0 +1,68 @@
+{
+  "string_order": ["E", "A", "D", "G", "B", "e"],
+  "chords": [
+    {
+      "symbol": "A",
+      "name": "Lá maior",
+      "aliases": ["A maior", "La maior", "A major", "Lá"],
+      "frets": ["X", 0, 2, 2, 2, 0],
+      "fingers": [null, null, 1, 2, 3, null],
+      "strum_from": "A",
+      "beginner_tip": "Mantenha os três dedos próximos na 2ª casa e deixe a corda mais grave abafada."
+    },
+    {
+      "symbol": "D",
+      "name": "Ré maior",
+      "aliases": ["D maior", "Re maior", "D major", "Ré"],
+      "frets": ["X", "X", 0, 2, 3, 2],
+      "fingers": [null, null, null, 1, 3, 2],
+      "strum_from": "D",
+      "beginner_tip": "Forme um pequeno triângulo com os dedos nas três cordas agudas; não toque as duas cordas mais graves."
+    },
+    {
+      "symbol": "E",
+      "name": "Mi maior",
+      "aliases": ["E maior", "Mi maior", "E major", "Mi"],
+      "frets": [0, 2, 2, 1, 0, 0],
+      "fingers": [null, 2, 3, 1, null, null],
+      "strum_from": "E",
+      "beginner_tip": "Use as pontas dos dedos: indicador na 1ª casa e os outros dois dedos lado a lado na 2ª."
+    },
+    {
+      "symbol": "C",
+      "name": "Dó maior",
+      "aliases": ["C maior", "Do maior", "C major", "Dó"],
+      "frets": ["X", 3, 2, 0, 1, 0],
+      "fingers": [null, 3, 2, null, 1, null],
+      "strum_from": "A",
+      "beginner_tip": "Deixe a 3ª corda solta. Curve os dedos para evitar encostar nas cordas vizinhas."
+    },
+    {
+      "symbol": "G",
+      "name": "Sol maior",
+      "aliases": ["G maior", "Sol maior", "G major", "Sol"],
+      "frets": [3, 2, 0, 0, 0, 3],
+      "fingers": [2, 1, null, null, null, 3],
+      "strum_from": "E",
+      "beginner_tip": "Pressione as cordas grave e aguda com as pontas dos dedos e mantenha as três cordas do meio soltas."
+    },
+    {
+      "symbol": "Am",
+      "name": "Lá menor",
+      "aliases": ["Am menor", "A minor", "La menor", "Lá menor"],
+      "frets": ["X", 0, 2, 2, 1, 0],
+      "fingers": [null, null, 2, 3, 1, null],
+      "strum_from": "A",
+      "beginner_tip": "O indicador fica na 1ª casa da corda B; confira que a corda e mais aguda permaneça solta."
+    },
+    {
+      "symbol": "Em",
+      "name": "Mi menor",
+      "aliases": ["Em menor", "E minor", "Mi menor"],
+      "frets": [0, 2, 2, 0, 0, 0],
+      "fingers": [null, 2, 3, null, null, null],
+      "strum_from": "E",
+      "beginner_tip": "Use o médio e o anelar na 2ª casa das cordas A e D; as outras quatro cordas ficam soltas."
+    }
+  ]
+}

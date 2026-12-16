@@ -1,0 +1,28 @@
+# Environment and secrets
+.env
+.env.*
+.venv/
+venv/
+.streamlit/secrets.toml
+
+# Python bytecode and test caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+.#*
+.DS_Store
+Thumbs.db
+
+# Editor caches and workspace state
+.vscode/.ropeproject/
+.idea/**/caches/
+.idea/**/shelf/
+.idea/**/workspace.xml
